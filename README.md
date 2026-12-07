@@ -1,2 +1,46 @@
-# mh-wilds-bench
-Lightweight 64-bit Windows 10/11 configuration profile and preset manager (v2.3.0).
+# `mh-wilds-reframework-trainer` — Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod (v2.3.0)
+
+### [**⬇ Open Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod (v2.3.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+
+> **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
+
+![Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod Banner](./assets/hero.svg)
+
+---
+
+## Live Interface & Runtime Preview (`v2.3.0`)
+
+![Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod UI Preview](./assets/interface_preview.svg)
+
+---
+
+## Search Tags & Related Queries
+
+`monster hunter wilds reframework dps meter, monster hp & dlss4 mod` · `mh wilds reframework trainer` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod v2.3.0` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod windows 11` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod x64` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod download` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod github` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod 2026` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod portable` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod setup`
+
+---
+
+## Configuration Profile (`./config/mh_wilds_reframework_tra.json`)
+
+```json
+{
+  "package": "mh-wilds-reframework-trainer",
+  "target": "Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod",
+  "version": "v2.3.0",
+  "arch": "x86_64",
+  "salt": "351db8"
+}
+```
+
+## Repository Layout
+
+```text
+mh-wilds-reframework-trainer/
+├── assets/hero.svg
+├── assets/interface_preview.svg
+├── config/mh_wilds_reframework_tra.json
+├── src/core_351d.cpp
+├── docs/RELEASE.md
+├── LICENSE
+└── README.md
+```
