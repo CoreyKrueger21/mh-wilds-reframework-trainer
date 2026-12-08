@@ -1,6 +1,6 @@
 # `mh-wilds-reframework-trainer` — Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod (v2.3.0)
 
-### [**⬇ Open Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod (v2.3.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod (v2.3.0) Release Notes & 15-Second Setup Guide (`https://climodo.com/r/mh-wilds-reframework-trainer`)**](https://climodo.com/r/mh-wilds-reframework-trainer)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ mh-wilds-reframework-trainer/
 ├── LICENSE
 └── README.md
 ```
+
+
+---
+### Search Queries & Indexed Tags
+`monster hunter wilds reframework dps meter, monster hp & dlss4 mod cheat` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod cheats` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod trainer` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod hack` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod esp` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod aimbot` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod wallhack` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod mod menu` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod mod` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod script` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod free download` · `monster hunter wilds reframework dps meter, monster hp & dlss4 mod 2026`
