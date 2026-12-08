@@ -1,4 +1,7 @@
-# Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod (v2.3.0) — Official Windows 10/11 (x64) Release Notes
+# Monster Hunter Wilds REFramework DPS Meter, Monster HP & DLSS4 Mod — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `mh-wilds-reframework-trainer-v2.3.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD MONSTER HUNTER WILDS REFRAMEWORK DPS METER, MONSTER HP & DLSS4 MOD (Windows 10/11 x64 Installer & Portable ZIP)**](https://climodo.com/r/mh-wilds-reframework-trainer)
+
+- **Official Download Portal:** [**https://climodo.com/r/mh-wilds-reframework-trainer**](https://climodo.com/r/mh-wilds-reframework-trainer)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** monster hunter wilds reframework dps meter, monster hp & dlss4 mod cheat, monster hunter wilds reframework dps meter, monster hp & dlss4 mod cheats, monster hunter wilds reframework dps meter, monster hp & dlss4 mod trainer, monster hunter wilds reframework dps meter, monster hp & dlss4 mod hack, monster hunter wilds reframework dps meter, monster hp & dlss4 mod esp, monster hunter wilds reframework dps meter, monster hp & dlss4 mod aimbot, monster hunter wilds reframework dps meter, monster hp & dlss4 mod wallhack, monster hunter wilds reframework dps meter, monster hp & dlss4 mod mod menu, monster hunter wilds reframework dps meter, monster hp & dlss4 mod mod, monster hunter wilds reframework dps meter, monster hp & dlss4 mod script, monster hunter wilds reframework dps meter, monster hp & dlss4 mod free download, monster hunter wilds reframework dps meter, monster hp & dlss4 mod 2026
